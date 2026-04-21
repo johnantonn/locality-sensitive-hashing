@@ -1,6 +1,12 @@
 # Locality Sensitive Hashing
 Implementation of locality sensitive hashing algorithm for finding similar pairs of Stack Overflow posts.
 
+> **Status:** Personal / university coursework archive — **not actively maintained**. Dependencies and tooling may be outdated.
+
+## How to run
+
+Compile the **Java** sources under `code/` (see README parameters such as `-method`, `-dataFile`). Run with a JVM compatible with the original assignment; large `Questions.xml` inputs are optional for quick tests.
+
 # Problem
 Finding sets of similar objects in large collections is a simple problem with a variety of applications. Examples include identifying people with similar movie tastes, and identifying similar documents to avoid plagiarism among others.
 
